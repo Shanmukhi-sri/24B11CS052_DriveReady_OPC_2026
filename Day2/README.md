@@ -92,29 +92,7 @@ Use a `while` loop to allow customers to interact continuously.
 - Stop when the customer enters `bye`, `exit`, or `quit`.
 - Handle keyboard interruptions gracefully.
 
-## Chatbot Testing
 
-The chatbot was tested with the following customer interactions:
-
-| Test | Customer message | Expected behaviour |
-|---|---|---|
-| 1 | What is your bakery name? | Introduce the bakery |
-| 2 | What cakes do you offer? | Display menu and prices |
-| 3 | Do you make eggless cakes? | Confirm eggless availability |
-| 4 | My name is Sai. | Remember the customer's name |
-| 5 | I want two chocolate cakes. | Calculate ₹1,300 |
-| 6 | Can I place an order for today? | Explain the 24-hour notice |
-| 7 | What is the price of five cupcakes? | Calculate ₹400 |
-| 8 | Can you help me plan a birthday surprise? | Refer unknown services to the owner |
-| 9 | Bye | End the conversation politely |
-
-## Additional Practical Tasks – Your 10%
-
-1. **Prompt Engineering:** Remove the RULES section and test how the chatbot responds to unsupported delivery requests. Restore the rules and compare the responses.
-
-2. **Few-Shot Prompting:** Create a simple business-message classifier using three examples and test it with five new messages.
-
-3. **Structured JSON Output:** Ask the chatbot to return order details in JSON format containing name, item, quantity, date, and eggless preference. Parse the response using `json.loads()` with exception handling.
 
 4. **Conversation Memory:** Change `MAX_TURNS` to 2, provide your name, continue the conversation for three turns, and check whether the chatbot remembers your name.
 
