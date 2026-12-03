@@ -1,28 +1,5 @@
 # Day 5 – Memory and RAG in AI Agents
 
-## Project Overview
-This project is part of the **AI Agents Workshop – Level 2 (Single Agent)**. The objective is to improve the Sweet Crumbs Home Bakery AI assistant by adding conversation memory and Retrieval-Augmented Generation (RAG).
-
-The agent can remember individual customer conversations, search bakery policies using ChromaDB, and answer questions based on stored information without making up facts.
-
-## Objectives
-- Understand the three types of memory in AI agents.
-- Implement conversation memory using `InMemorySaver` and `thread_id`.
-- Understand embeddings and semantic search.
-- Store business information in ChromaDB.
-- Implement RAG (Retrieval-Augmented Generation).
-- Create a custom `search_faq` tool.
-- Integrate memory and RAG into the Day 4 agent.
-- Test the agent with different customers and unsupported questions.
-
-## Technologies Used
-- Python
-- LangChain
-- LangGraph
-- LangChain-Groq
-- Groq LLM
-- ChromaDB
-- Google Colab
 
 ## Features
 
@@ -139,42 +116,3 @@ Use `InMemorySaver()` as the checkpointer and assign a separate `thread_id` to e
 
 Test the agent with different customer questions and follow-ups.
 
-## Testing
-
-The following test cases are used to evaluate the agent:
-
-| Test Case | Expected Behaviour |
-|---|---|
-| Do you deliver? | Retrieve delivery policy |
-| Is the plum cake nut-free? | Explain allergen information |
-| How much notice for a photo cake? | Return 48 hours |
-| Can I pay by UPI? | Explain payment policy |
-| Do you sell biryani? | Avoid guessing and check with the owner |
-| What is my name? | Remember information from the same thread |
-| Switch customer thread | Keep customer conversations separate |
-
-The existing `run_tests()` function and `tests.csv` from Day 3 are used to evaluate the agent.
-
-**Target:** Achieve at least 80% test pass rate.
-
-## Learning Outcomes
-
-By completing Day 5, I learned how to:
-- Implement short-term conversation memory.
-- Manage multiple customer conversations using thread IDs.
-- Understand embeddings and semantic search.
-- Store and retrieve information using ChromaDB.
-- Implement RAG in an AI agent.
-- Create custom retrieval tools using LangChain.
-- Reduce hallucinations by grounding answers in business information.
-- Integrate tools, memory, knowledge and testing into one AI agent.
-
-## Conclusion
-
-Day 5 completes the Level 2 Single Agent project by combining tools, conversation memory and RAG. The Sweet Crumbs Home Bakery assistant can now manage customer conversations, retrieve business policies, answer questions using stored information and handle unsupported questions without making assumptions.
-
-**Workshop:** AI Agents Workshop  
-**Level:** Level 2 – Single Agent  
-**Day:** 5 – Memory and RAG  
-**Platform:** Google Colab  
-**Case Study:** Sweet Crumbs Home Bakery
