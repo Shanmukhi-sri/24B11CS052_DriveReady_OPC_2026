@@ -1,13 +1,13 @@
-# Day 9 – Connecting AI Agents to the Real World 🚀
+# Day 9 – Connecting AI Agents to the Real World 
 
 ## AI Agents Workshop | Level 4 Capstone
 
-### 📌 Overview
+###  Overview
 Day 9 focuses on connecting the AI Agent team built on Day 8 to real-world applications. The project integrates Telegram for customer interaction, Google Sheets for order storage, and Gmail for sending invoice copies.
 
 The main concept is to keep the existing AI agents unchanged while adding external integrations through adapters.
 
-## 🎯 Topics Covered
+##  Topics Covered
 
 1. **From Terminal to the Real World**
    - Understanding capstone architecture.
