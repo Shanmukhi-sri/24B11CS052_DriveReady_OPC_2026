@@ -94,8 +94,4 @@ Use a `while` loop to allow customers to interact continuously.
 
 
 
-4. **Conversation Memory:** Change `MAX_TURNS` to 2, provide your name, continue the conversation for three turns, and check whether the chatbot remembers your name.
 
-5. **Build Your Own Business Chatbot:** Adapt the implementation for another business using:
-   - A product or service dictionary.
-   - A system prompt
