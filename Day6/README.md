@@ -1,21 +1,5 @@
 # Day 6 – Workflows, Planning and LangGraph
 
-## Overview
-Day 6 focuses on building structured AI workflows using **LangGraph**. The main objective is to understand how workflows and AI agents work together, implement message routing, manage shared state, and create conditional paths using LangGraph.
-
-The implementation is based on the **Sweet Crumbs Home Bakery** case study, where customer messages are automatically classified and routed to the appropriate handler.
-
-## Objectives
-- Understand the difference between workflows and AI agents.
-- Learn planning techniques: Chain-of-Thought, ReAct, and Plan-and-Execute.
-- Implement a message router using Python and conditional statements.
-- Understand state management using `TypedDict`.
-- Build workflows using LangGraph's `StateGraph`.
-- Implement nodes, edges, and conditional edges.
-- Visualize workflows using Mermaid diagrams.
-- Monitor execution using LangGraph streaming.
-- Integrate multiple specialized AI agents into a single workflow.
-
 ## Concepts Covered
 
 ### 1. Workflows vs Agents
@@ -88,35 +72,3 @@ The three possible routes are:
 2. **Order:** Routes the message to the Order Agent.
 3. **Other:** Returns a general bakery response.
 
-## Technologies Used
-- Python
-- Google Colab
-- LangChain
-- LangGraph
-- Groq LLM
-- Pydantic
-- TypedDict
-- Mermaid
-
-## Testing
-Tested the workflow with different customer messages, including:
-
-1. "Do you deliver to my area?"
-2. "I'm Ravi, book 2 eggless plum cakes for 24 Dec."
-3. "Good morning!"
-4. "Is the plum cake nut-free?"
-
-Also explored ambiguous messages and Telugu-English mixed inputs to check the classifier's routing accuracy.
-
-## Learning Outcomes
-- Understood how to combine workflows with AI agents.
-- Learned to create structured and conditional execution paths.
-- Gained practical experience with LangGraph state management.
-- Built a multi-path routing system.
-- Learned to visualize and debug graph execution.
-- Understood how specialized agents can work within a common workflow.
-
-## Key Takeaway
-Day 6 demonstrates how to build an organized AI system where a central workflow classifies customer requests and routes them to specialized agents. This provides the foundation for multi-agent collaboration, human approval, and supervisor-based architectures introduced in the upcoming sessions.
-
-**Next: Day 7 – Multi-Agent Workflow with Human Approval.**
