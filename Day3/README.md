@@ -105,31 +105,4 @@ Test the agent with a bakery-related question.
 
 This is an introductory implementation with an empty tool list. Real tool integration is planned for a later session.
 
-## Additional Testing
 
-The chatbot was tested with customer scenarios involving:
-
-- Birthday cake customization.
-- Astronomy-themed cake designs.
-- Eggless cake availability.
-- Advance-order requirements.
-- Customer allergy concerns.
-- Birthday cake messages.
-- Delivery and pickup questions.
-- Payment methods.
-- Cake transportation and storage.
-- Remembering previous conversation details.
-
-## Final Outcome
-
-Successfully implemented:
-
-1. A bakery customer support assistant using LangChain.
-2. Dynamic prompt templates with conversation history.
-3. An LCEL processing chain.
-4. Session-based conversational memory.
-5. Automated CSV-based chatbot testing.
-6. Test result reporting with PASS/FAIL status.
-7. An introductory LangChain agent.
-
-**Day 3 Deliverable:** A conversational bakery assistant with memory, automated testing, and a basic introduction to LangChain agents.
