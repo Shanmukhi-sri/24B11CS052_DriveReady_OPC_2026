@@ -1,14 +1,6 @@
 
 # Day 8 – Multi-Agent AI Workforce with Supervisor
 
-## Overview
-
-Day 8 focuses on building a complete multi-agent AI workforce using **LangChain, LangGraph and Groq LLM**.
-
-The Sweet Crumbs Home Bakery project is upgraded with three specialized agents managed by a Supervisor.
-
-The system handles customer enquiries, prepares orders, requests owner approval, saves confirmed orders and generates invoices.
-
 ## Topics Covered
 
 ### 1. Designing Agents from Business Problems
