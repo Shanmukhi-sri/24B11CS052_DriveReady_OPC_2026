@@ -1,13 +1,6 @@
 
 # Day 7 – Multi-Agent Systems & Human-in-the-Loop Approval
 
-## Overview
-Day 7 focuses on building a multi-agent workflow using **LangGraph** and moving the project from Google Colab to VS Code.
-
-The main objective is to divide business responsibilities between agents and introduce human approval before performing important operations.
-
-**Case Study:** Sweet Crumbs Home Bakery
-
 ## Topics Covered
 
 ### 1. From Google Colab to VS Code
